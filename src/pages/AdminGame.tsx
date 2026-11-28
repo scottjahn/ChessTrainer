@@ -4,6 +4,7 @@ import { Chess } from 'chess.js';
 import { Board } from '../components/Board';
 import { ClassPill, formatDate, formatTimeControl } from '../components/bits';
 import { api, type GameDetail } from '../lib/api';
+import { copyText } from '../lib/clipboard';
 import { CLASSIFICATION_META, classifyMove, formatScore, negate, winPercent } from '../lib/classify';
 import { Engine, type EngineLine } from '../lib/engine';
 import { moveLabel, playLine, pvToSan, uciToSan, type LineStep } from '../lib/chessutil';
@@ -446,6 +447,7 @@ function GameReview({ gameId }: { gameId: number }) {
         <div className="spacer" />
         <GameStep game={neighbours.prev} label="← Previous" />
         <GameStep game={neighbours.next} label="Next →" />
+        <CopyPgnButton pgn={game.pgn} />
         {game.url?.startsWith('http') && <a className="btn small" href={game.url} target="_blank" rel="noreferrer">chess.com ↗</a>}
       </div>
 
@@ -1032,5 +1034,24 @@ function MoveList({
         </div>
       ))}
     </div>
+  );
+}
+
+/** Puts the game's PGN on the clipboard, e.g. for chess.com's analysis board. */
+function CopyPgnButton({ pgn }: { pgn: string }) {
+  const [state, setState] = useState<'idle' | 'copied' | 'failed'>('idle');
+  const copy = async () => {
+    try {
+      await copyText(pgn);
+      setState('copied');
+    } catch {
+      setState('failed');
+    }
+    window.setTimeout(() => setState('idle'), 1800);
+  };
+  return (
+    <button className="small" onClick={copy}>
+      {state === 'copied' ? 'Copied' : state === 'failed' ? 'Copy failed' : 'Copy PGN'}
+    </button>
   );
 }

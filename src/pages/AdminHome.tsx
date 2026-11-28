@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AdminTabs, formatDate, formatTimeControl } from '../components/bits';
 import { api } from '../lib/api';
+import { copyText } from '../lib/clipboard';
 import { CLASSIFICATION_META } from '../lib/classify';
 import type { DuolingoGame, Game, PuzzleIndexRow, RemoteGame, Settings } from '../lib/types';
 
@@ -464,7 +465,12 @@ function DuolingoGamesCard({ hasToken, onImport }: { hasToken: boolean; onImport
 
   const copyPgn = async (g: DuolingoGame) => {
     if (!g.pgn) return;
-    await navigator.clipboard.writeText(g.pgn);
+    try {
+      await copyText(g.pgn);
+    } catch (e) {
+      setError((e as Error).message);
+      return;
+    }
     setCopied(g.match_id);
     window.setTimeout(() => setCopied((id) => (id === g.match_id ? null : id)), 1800);
   };
