@@ -411,17 +411,35 @@ export function Trainer() {
         </div>
 
         <div className="stack">
-          {/* Collapsed by default: on a short screen the controls below matter
-              more than the game's metadata. */}
-          <details className="card collapsible">
-            <summary>
-              <h2>This game</h2>
-              <span className="tiny muted">{gameSummary(game, puzzle.sideToMove)}</span>
-            </summary>
-            <div style={{ marginTop: 14 }}>
-              <GameMeta game={game} side={puzzle.sideToMove} />
+          {/* First on a phone: the verdict, the buttons and Next must all fit
+              under the board without scrolling. */}
+          <div className="stack controls" style={{ gap: 9 }}>
+            <div className="verdict" aria-live="polite">
+              {phase === 'solved' && <><span>✓</span><span className="good">Correct — {sans(steps)}</span></>}
+              {phase === 'failed' && <span className="bad">✗ {wrong?.san} is not it. Try again.</span>}
+              {phase === 'revealed' && (
+                <span className="shown">The {multiMove ? 'line' : 'move'} was {sans(solution)}</span>
+              )}
+              {phase === 'waiting' && hinting && <span className="muted">Move the highlighted piece.</span>}
+              {phase === 'waiting' && !hinting && playedLine.length > 0 && (
+                <span className="good">
+                  ✓ {steps[playedLine.length - (yourTurn ? 2 : 1)]?.san} is right — keep going.
+                </span>
+              )}
             </div>
-          </details>
+
+            <div className="row">
+              <button onClick={hint} disabled={hinting || done || !yourTurn}>
+                Hint
+              </button>
+              <button onClick={reveal} disabled={done}>
+                Show solution
+              </button>
+            </div>
+            <button className="primary wide" onClick={next}>
+              Next puzzle →
+            </button>
+          </div>
 
           <div className="card">
             <div className="card-head"><h2>This puzzle</h2></div>
@@ -444,41 +462,6 @@ export function Trainer() {
               </div>
             </div>
 
-            <PuzzleLinks puzzle={puzzle} game={game} />
-
-            <div className="stack controls" style={{ gap: 9 }}>
-              <div className="verdict" aria-live="polite">
-                {phase === 'solved' && <><span>✓</span><span className="good">Correct — {sans(steps)}</span></>}
-                {phase === 'failed' && <span className="bad">✗ {wrong?.san} is not it. Try again.</span>}
-                {phase === 'revealed' && (
-                  <span className="shown">The {multiMove ? 'line' : 'move'} was {sans(solution)}</span>
-                )}
-                {phase === 'waiting' && hinting && <span className="muted">Move the highlighted piece.</span>}
-                {phase === 'waiting' && !hinting && playedLine.length > 0 && (
-                  <span className="good">
-                    ✓ {steps[playedLine.length - (yourTurn ? 2 : 1)]?.san} is right — keep going.
-                  </span>
-                )}
-              </div>
-
-              <div className="row">
-                <button onClick={hint} disabled={hinting || done || !yourTurn}>
-                  Hint
-                </button>
-                <button onClick={reveal} disabled={done}>
-                  Show solution
-                </button>
-              </div>
-              <button className="primary wide" onClick={next}>
-                Next puzzle →
-              </button>
-              <p className="tiny faint" style={{ margin: 0 }}>
-                Shortcuts: <b>←</b>/<b>→</b> step · <b>H</b> hint · <b>S</b> solution · <b>N</b> next
-              </p>
-            </div>
-
-            {/* Below the controls: this block only appears once the puzzle is
-                settled, and must not push the buttons off a short screen. */}
             {done && (
               <dl className="meta-grid" style={{ marginTop: 14 }}>
                 <dt>
@@ -499,6 +482,22 @@ export function Trainer() {
             )}
 
             {done && puzzle.note && <p className="tiny muted" style={{ marginTop: 12 }}>{puzzle.note}</p>}
+
+            <details className="collapsible puzzle-game">
+              <summary>
+                <b>Game</b>
+                <span className="tiny muted">{gameSummary(game, puzzle.sideToMove)}</span>
+              </summary>
+              <div style={{ marginTop: 12 }}>
+                <GameMeta game={game} side={puzzle.sideToMove} />
+              </div>
+            </details>
+
+            <PuzzleLinks puzzle={puzzle} game={game} />
+
+            <p className="tiny faint" style={{ margin: '12px 0 0' }}>
+              Shortcuts: <b>←</b>/<b>→</b> step · <b>H</b> hint · <b>S</b> solution · <b>N</b> next
+            </p>
           </div>
         </div>
       </div>

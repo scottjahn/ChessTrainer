@@ -409,7 +409,7 @@ label.field > span {
   100% { box-shadow: 0 0 0 16px rgba(250, 65, 45, 0); }
 }
 
-.controls { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border-soft); }
+.puzzle-game { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border-soft); }
 button.wide { justify-content: center; }
 .verdict { font-size: 15px; font-weight: 650; min-height: 24px; display: flex; align-items: center; gap: 7px; }
 /* The state word is a span inside .verdict, so colour the descendant. */
