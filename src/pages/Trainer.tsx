@@ -467,13 +467,16 @@ export function Trainer() {
                 <dt>
                   {mover ? <span style={{ textTransform: 'none' }}>{mover}</span> : 'You'} played
                 </dt>
-                <dd className="mono">{puzzle.playedSan ?? '—'}</dd>
-                <dt>Best</dt>
-                <dd className="mono">{sans(solution)}</dd>
-                <dt>Eval</dt>
+                {/* evalAfter is the position after the played move; evalBefore
+                    is the engine's best line from the puzzle position. */}
                 <dd className="mono">
-                  {formatScore(puzzle.evalBefore, puzzle.sideToMove === 'w')} →{' '}
-                  {formatScore(puzzle.evalAfter, puzzle.sideToMove === 'w')}
+                  {puzzle.playedSan ?? '—'}
+                  <span className="muted"> {formatScore(puzzle.evalAfter, puzzle.sideToMove === 'w')}</span>
+                </dd>
+                <dt>Best</dt>
+                <dd className="mono">
+                  {sans(solution)}
+                  <span className="muted"> {formatScore(puzzle.evalBefore, puzzle.sideToMove === 'w')}</span>
                   {puzzle.wpLoss != null && (
                     <span className="muted"> ({puzzle.wpLoss.toFixed(0)}% swing)</span>
                   )}
