@@ -774,7 +774,12 @@ function PuzzleEditor({
 
       <dl className="meta-grid">
         <dt>You played</dt>
-        <dd className="mono">{played.san}</dd>
+        <dd className="mono">
+          {played.san}
+          {row?.eval_after && (
+            <span className="muted"> ({formatScore(row.eval_after, played.color === 'w')})</span>
+          )}
+        </dd>
         <dt>Engine best</dt>
         <dd className="mono">
           {row?.best_san ?? pv[0] ?? '—'}
