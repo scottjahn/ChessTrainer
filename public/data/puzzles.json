@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-15T22:42:54.937Z",
+  "exportedAt": "2026-12-16T03:25:21.700Z",
   "counts": {
-    "puzzles": 137,
+    "puzzles": 140,
     "games": 43,
     "openings": 7,
     "lines": 52
@@ -6014,6 +6014,87 @@
       "prevSan": "exd5",
       "prevUci": "e4d5",
       "note": "Wins a tempo on the bishop"
+    },
+    {
+      "id": 154,
+      "gameId": 56,
+      "ply": 31,
+      "fen": "r1q2rk1/p3bppp/1p6/3pP3/2p2Bn1/2P5/PPQN1P1P/2K2R1R b - - 1 16",
+      "sideToMove": "b",
+      "playedSan": "Qd8",
+      "playedUci": "c8d8",
+      "solutionSan": "f6",
+      "solutionUci": "f7f6",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "blunder",
+      "wpLoss": 54.367273563055534,
+      "evalBefore": {
+        "type": "cp",
+        "value": 327
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -335
+      },
+      "fenPrev": "r1q2rk1/p3bppp/1p6/3pP3/2p2Bn1/2P5/PPQN1P1P/2KR3R w - - 0 16",
+      "prevSan": "Rdf1",
+      "prevUci": "d1f1",
+      "note": "Supports the knight stepping back to e5 if attacked"
+    },
+    {
+      "id": 155,
+      "gameId": 56,
+      "ply": 43,
+      "fen": "r2q3k/p3bp1p/1p5p/3pPP2/2p5/2P4P/PPQN4/2K3R1 b - - 0 22",
+      "sideToMove": "b",
+      "playedSan": "Qc7",
+      "playedUci": "d8c7",
+      "solutionSan": "Bc5",
+      "solutionUci": "e7c5",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "blunder",
+      "wpLoss": 43.553727706065644,
+      "evalBefore": {
+        "type": "cp",
+        "value": 124
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -418
+      },
+      "fenPrev": "r2q3k/p3bp1p/1p5p/3pPP2/2p5/2P4P/PPQN4/2K2Rr1 w - - 0 22",
+      "prevSan": "Rxg1",
+      "prevUci": "f1g1",
+      "note": "Win a tempo on the rook and need to keep the queen on the back rank to defend the enemy queen and rook"
+    },
+    {
+      "id": 156,
+      "gameId": 56,
+      "ply": 45,
+      "fen": "r6k/p1q1bp1p/1p3P1p/3pP3/2p5/2P4P/PPQN4/2K3R1 b - - 0 23",
+      "sideToMove": "b",
+      "playedSan": "Bc5",
+      "playedUci": "e7c5",
+      "solutionSan": "Rg8",
+      "solutionUci": "a8g8",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 17.881728296347305,
+      "evalBefore": {
+        "type": "cp",
+        "value": -414
+      },
+      "evalAfter": {
+        "type": "mate",
+        "value": -2
+      },
+      "fenPrev": "r6k/p1q1bp1p/1p5p/3pPP2/2p5/2P4P/PPQN4/2K3R1 w - - 1 23",
+      "prevSan": "f6",
+      "prevUci": "f5f6",
+      "note": "Need to trade off rooks so we don't get mated"
     }
   ]
 }
