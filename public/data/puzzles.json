@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-20T19:45:47.612Z",
+  "exportedAt": "2026-12-20T19:48:49.190Z",
   "counts": {
     "puzzles": 145,
     "games": 45,
@@ -5048,7 +5048,7 @@
       "solutionUci": "d4f2",
       "altSolutions": [],
       "continuation": [],
-      "classification": "miss",
+      "classification": "mistake",
       "wpLoss": 0,
       "evalBefore": {
         "type": "cp",
