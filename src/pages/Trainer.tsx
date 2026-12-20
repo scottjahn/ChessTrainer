@@ -29,7 +29,7 @@ interface Frame {
   label: string;
 }
 
-const ALL_CLASSES = ['blunder', 'miss', 'mistake', 'inaccuracy'] as const;
+const ALL_CLASSES = ['blunder', 'miss', 'mistake'] as const;
 
 /** chess.com-style cross on the square a refused move landed on. */
 const WRONG_SQUARE: React.CSSProperties = {

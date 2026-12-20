@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-20T19:35:29.211Z",
+  "exportedAt": "2026-12-20T19:45:47.612Z",
   "counts": {
-    "puzzles": 146,
+    "puzzles": 145,
     "games": 45,
     "openings": 7,
     "lines": 52
@@ -2170,33 +2170,6 @@
     }
   ],
   "puzzles": [
-    {
-      "id": 1,
-      "gameId": 1,
-      "ply": 31,
-      "fen": "r2qkr2/ppp4p/5np1/4Q3/6b1/8/PB3PPP/RN3RK1 b - - 0 16",
-      "sideToMove": "b",
-      "playedSan": "Qe7",
-      "playedUci": "d8e7",
-      "solutionSan": "Kf7",
-      "solutionUci": "e8f7",
-      "altSolutions": [],
-      "continuation": [],
-      "classification": "inaccuracy",
-      "wpLoss": 9.176711281233647,
-      "evalBefore": {
-        "type": "cp",
-        "value": -186
-      },
-      "evalAfter": {
-        "type": "cp",
-        "value": -308
-      },
-      "fenPrev": "r2qkr2/ppp4p/5np1/4n1Q1/6b1/8/PB3PPP/RN3RK1 w - - 0 16",
-      "prevSan": "Qxe5+",
-      "prevUci": "g5e5",
-      "note": "Allows for Ba3 skewer after white queen moves to safety"
-    },
     {
       "id": 2,
       "gameId": 1,
@@ -5071,13 +5044,11 @@
       "sideToMove": "b",
       "playedSan": "Bxa1+",
       "playedUci": "d4a1",
-      "solutionSan": "Bxa1+",
-      "solutionUci": "d4a1",
-      "altSolutions": [
-        "d4f2"
-      ],
+      "solutionSan": "Bxf2+",
+      "solutionUci": "d4f2",
+      "altSolutions": [],
       "continuation": [],
-      "classification": "best",
+      "classification": "miss",
       "wpLoss": 0,
       "evalBefore": {
         "type": "cp",
