@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-20T19:48:49.190Z",
+  "exportedAt": "2026-12-20T19:53:02.201Z",
   "counts": {
     "puzzles": 145,
     "games": 45,
@@ -5049,14 +5049,14 @@
       "altSolutions": [],
       "continuation": [],
       "classification": "mistake",
-      "wpLoss": 0,
+      "wpLoss": 1.107270657998086,
       "evalBefore": {
-        "type": "cp",
-        "value": 1220
+        "type": "mate",
+        "value": 8
       },
       "evalAfter": {
         "type": "cp",
-        "value": 1696
+        "value": 1220
       },
       "fenPrev": "rn1q1rk1/p4pp1/2p2n1p/P4b2/3b4/1B3PQ1/3KNP1P/R1B4R w - - 0 18",
       "prevSan": "Rg1",
