@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-16T03:25:21.700Z",
+  "exportedAt": "2026-12-20T19:35:29.211Z",
   "counts": {
-    "puzzles": 140,
-    "games": 43,
+    "puzzles": 146,
+    "games": 45,
     "openings": 7,
     "lines": 52
   },
@@ -910,6 +910,48 @@
       "heroResult": "win",
       "whiteAccuracy": null,
       "blackAccuracy": null
+    },
+    "60": {
+      "id": 60,
+      "url": "https://www.chess.com/game/daily/1061457472",
+      "event": "",
+      "white": "scottjahn",
+      "black": "timbajimba",
+      "whiteElo": 840,
+      "blackElo": 828,
+      "result": "0-1",
+      "playedAt": "2026-11-10T23:24:15Z",
+      "timeControl": "1/259200",
+      "timeClass": "daily",
+      "eco": "B08",
+      "ecoUrl": "https://www.chess.com/openings/Pirc-Defense-Classical-Variation-4...Bg7-5.Bc4-O-O-6.O-O",
+      "termination": "timbajimba won by checkmate",
+      "hero": "scottjahn",
+      "heroColor": "w",
+      "heroResult": "loss",
+      "whiteAccuracy": 74.46,
+      "blackAccuracy": 78.9
+    },
+    "62": {
+      "id": 62,
+      "url": "https://www.chess.com/game/daily/1058461650",
+      "event": "",
+      "white": "scottjahn",
+      "black": "testaccount1999",
+      "whiteElo": 882,
+      "blackElo": 911,
+      "result": "1-0",
+      "playedAt": "2026-11-06T20:05:21Z",
+      "timeControl": "1/432000",
+      "timeClass": "daily",
+      "eco": "B27",
+      "ecoUrl": "https://www.chess.com/openings/Sicilian-Defense-2.Nf3",
+      "termination": "scottjahn won by resignation",
+      "hero": "scottjahn",
+      "heroColor": "w",
+      "heroResult": "win",
+      "whiteAccuracy": 76.4,
+      "blackAccuracy": 73.01
     }
   },
   "openings": [
@@ -6095,6 +6137,176 @@
       "prevSan": "f6",
       "prevUci": "f5f6",
       "note": "Need to trade off rooks so we don't get mated"
+    },
+    {
+      "id": 157,
+      "gameId": 60,
+      "ply": 36,
+      "fen": "r4rnk/1ppbp1bp/p2q2p1/3P4/P1B1p3/1P2B2P/2PQNPP1/3R1RK1 w - - 6 19",
+      "sideToMove": "w",
+      "playedSan": "Bd4",
+      "playedUci": "e3d4",
+      "solutionSan": "Ng3",
+      "solutionUci": "e2g3",
+      "altSolutions": [
+        "e2c3",
+        "a4a5"
+      ],
+      "continuation": [],
+      "classification": "blunder",
+      "wpLoss": 25.970151180950765,
+      "evalBefore": {
+        "type": "cp",
+        "value": 247
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -51
+      },
+      "fenPrev": "r4rnk/1pp1p1bp/p2q2p1/3P1b2/P1B1p3/1P2B2P/2PQNPP1/3R1RK1 b - - 5 18",
+      "prevSan": "Bd7",
+      "prevUci": "f5d7",
+      "note": "Need to move the knight to not allow the bishop to be trapped"
+    },
+    {
+      "id": 158,
+      "gameId": 60,
+      "ply": 60,
+      "fen": "r2q1rk1/3b4/p1pP1np1/7p/P2Q2P1/1PN4P/5P2/3R1RK1 w - - 1 31",
+      "sideToMove": "w",
+      "playedSan": "Kh2",
+      "playedUci": "g1h2",
+      "solutionSan": "Rfe1",
+      "solutionUci": "f1e1",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "blunder",
+      "wpLoss": 21.3046412661024,
+      "evalBefore": {
+        "type": "cp",
+        "value": -101
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -385
+      },
+      "fenPrev": "r4rk1/2qb4/p1pP1np1/7p/P2Q2P1/1PN4P/5P2/3R1RK1 b - - 0 30",
+      "prevSan": "Qd8",
+      "prevUci": "c7d8",
+      "note": "Get the rook on the open file, if they take you can move it to 7th rank supported by the pawn"
+    },
+    {
+      "id": 159,
+      "gameId": 60,
+      "ply": 80,
+      "fen": "r4r1k/8/p1QP2p1/5b2/P5q1/1PN3n1/6R1/3R2K1 w - - 6 41",
+      "sideToMove": "w",
+      "playedSan": "b4",
+      "playedUci": "b3b4",
+      "solutionSan": "d7",
+      "solutionUci": "d6d7",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "blunder",
+      "wpLoss": 25.76534920606261,
+      "evalBefore": {
+        "type": "cp",
+        "value": -163
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -607
+      },
+      "fenPrev": "r4r1k/8/p1QP2p1/5b1n/P5q1/1PN5/6R1/3R2K1 b - - 5 40",
+      "prevSan": "Ng3",
+      "prevUci": "h5g3",
+      "note": "Pushing the pawn stops the rook from xraying the knight, and if they capture with the bishop you can trade the queen for bishop+knight+rook"
+    },
+    {
+      "id": 161,
+      "gameId": 62,
+      "ply": 6,
+      "fen": "rnbqkbnr/pp1p1p1p/8/2p1p1N1/4P3/8/PPPP1PPP/RNBQKB1R w KQkq - 0 4",
+      "sideToMove": "w",
+      "playedSan": "d3",
+      "playedUci": "d2d3",
+      "solutionSan": "Qh5",
+      "solutionUci": "d1h5",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 15.758134440942527,
+      "evalBefore": {
+        "type": "cp",
+        "value": 438
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 200
+      },
+      "fenPrev": "rnbqkbnr/pp1ppp1p/8/2p3N1/4P3/8/PPPP1PPP/RNBQKB1R b KQkq - 0 3",
+      "prevSan": "e5",
+      "prevUci": "e7e5",
+      "note": "Threatens checkmate"
+    },
+    {
+      "id": 162,
+      "gameId": 62,
+      "ply": 24,
+      "fen": "r2qkb1r/pp6/3p3p/2p1pb2/1n6/2NPQN2/PPP1BPPP/R4RK1 w kq - 1 13",
+      "sideToMove": "w",
+      "playedSan": "Bd1",
+      "playedUci": "e2d1",
+      "solutionSan": "Nxe5",
+      "solutionUci": "f3e5",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 23.77554989536523,
+      "evalBefore": {
+        "type": "cp",
+        "value": 639
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 199
+      },
+      "fenPrev": "r2qkb1r/pp6/2np3p/2p1pb2/8/2NPQN2/PPP1BPPP/R4RK1 b kq - 0 12",
+      "prevSan": "Nb4",
+      "prevUci": "c6b4",
+      "note": "Opponent can't recapture e pawn - they get hit by Qxe5+ that wins the rook"
+    },
+    {
+      "id": 163,
+      "gameId": 62,
+      "ply": 52,
+      "fen": "1r5r/pp4Q1/k2p4/3Np3/2Pp3q/P2P1B1P/1P3P1P/R4R1K w - - 1 27",
+      "sideToMove": "w",
+      "playedSan": "Qg3",
+      "playedUci": "g7g3",
+      "solutionSan": "Qc7",
+      "solutionUci": "g7c7",
+      "altSolutions": [],
+      "continuation": [
+        "b7b6",
+        "d5b4",
+        "a6a5",
+        "c7a7"
+      ],
+      "classification": "miss",
+      "wpLoss": 3.522326466340772,
+      "evalBefore": {
+        "type": "mate",
+        "value": 3
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 899
+      },
+      "fenPrev": "1r1q3r/pp4Q1/k2p4/3Np3/2Pp4/P2P1B1P/1P3P1P/R4R1K b - c3 0 26",
+      "prevSan": "Qh4",
+      "prevUci": "d8h4",
+      "note": null
     }
   ]
 }
