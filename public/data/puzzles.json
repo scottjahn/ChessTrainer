@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-20T19:53:02.201Z",
+  "exportedAt": "2026-12-23T01:15:30.803Z",
   "counts": {
-    "puzzles": 145,
-    "games": 45,
+    "puzzles": 147,
+    "games": 46,
     "openings": 7,
     "lines": 52
   },
@@ -952,6 +952,27 @@
       "heroResult": "win",
       "whiteAccuracy": 76.4,
       "blackAccuracy": 73.01
+    },
+    "63": {
+      "id": 63,
+      "url": "https://www.chess.com/game/daily/1084265126",
+      "event": "",
+      "white": "JimMackessy",
+      "black": "scottjahn",
+      "whiteElo": 288,
+      "blackElo": 883,
+      "result": "0-1",
+      "playedAt": "2026-12-08T19:39:16Z",
+      "timeControl": "1/259200",
+      "timeClass": "daily",
+      "eco": "C20",
+      "ecoUrl": "https://www.chess.com/openings/Kings-Pawn-Opening-1...e5",
+      "termination": "scottjahn won by checkmate",
+      "hero": "scottjahn",
+      "heroColor": "b",
+      "heroResult": "win",
+      "whiteAccuracy": 61.05,
+      "blackAccuracy": 77.42
     }
   },
   "openings": [
@@ -6278,6 +6299,60 @@
       "prevSan": "Qh4",
       "prevUci": "d8h4",
       "note": null
+    },
+    {
+      "id": 164,
+      "gameId": 63,
+      "ply": 17,
+      "fen": "rn1q1rk1/pp3ppp/1bpp1n2/4p3/1P2P1bP/2NB1PQ1/P1PP2P1/1RB1K1NR b K - 0 9",
+      "sideToMove": "b",
+      "playedSan": "Bh5",
+      "playedUci": "g4h5",
+      "solutionSan": "Be6",
+      "solutionUci": "g4e6",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 10.96099561938481,
+      "evalBefore": {
+        "type": "cp",
+        "value": 198
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 71
+      },
+      "fenPrev": "rn1q1rk1/pp3ppp/1bpp1n2/4p3/1P2P1bP/2NB2Q1/P1PP1PP1/1RB1K1NR w K - 3 9",
+      "prevSan": "f3",
+      "prevUci": "f2f3",
+      "note": "Keep bishop central"
+    },
+    {
+      "id": 165,
+      "gameId": 63,
+      "ply": 25,
+      "fen": "rn1q1rk1/pp3pp1/1bp2nbp/3pp2P/1P2P3/2NB1P1Q/P1PP2P1/1RB1K1NR b K - 0 13",
+      "sideToMove": "b",
+      "playedSan": "Bxh5",
+      "playedUci": "g6h5",
+      "solutionSan": "Nxh5",
+      "solutionUci": "f6h5",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 16.219191994340832,
+      "evalBefore": {
+        "type": "cp",
+        "value": 280
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 82
+      },
+      "fenPrev": "rn1q1rk1/pp3pp1/1bp2nbp/3pp3/1P2P2P/2NB1P1Q/P1PP2P1/1RB1K1NR w K - 0 13",
+      "prevSan": "h5",
+      "prevUci": "h4h5",
+      "note": "Better to take with the knight because g4 doesn't work to kick - it creates an outpost that also wins a tempo on the queen."
     }
   ]
 }
