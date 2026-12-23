@@ -375,7 +375,10 @@ export function Trainer() {
             <span>{puzzle.sideToMove === 'w' ? 'White' : 'Black'} to play — find the missed move.</span>
           </div>
 
+          {/* Keyed so a new puzzle is set up at once: a reused board would slide
+              the old puzzle's pieces to their new squares first. */}
           <Board
+            key={puzzle.id}
             fen={frame.fen}
             orientation={orientation}
             onMove={done || !onLiveStep || !yourTurn ? undefined : onMove}
