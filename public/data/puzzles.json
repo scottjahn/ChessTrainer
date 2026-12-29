@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-29T04:15:03.981Z",
+  "exportedAt": "2026-12-29T04:18:47.915Z",
   "counts": {
     "puzzles": 149,
     "games": 47,
-    "openings": 11,
-    "lines": 155
+    "openings": 10,
+    "lines": 148
   },
   "games": {
     "1": {
@@ -3896,157 +3896,6 @@
             "c7c6"
           ],
           "note": "…e4 and …Bxa1 looks tempting and Aman won with it, but Bg5 then gives White a big attack. Just build with …c6."
-        }
-      ]
-    },
-    {
-      "id": 1,
-      "name": "Nf3",
-      "color": "b",
-      "note": null,
-      "lines": [
-        {
-          "id": 7,
-          "name": "vs Calistan100 · Jan 9, 2026",
-          "moves": [
-            "d2d4",
-            "b8c6",
-            "e2e3",
-            "d7d5",
-            "a2a3",
-            "e7e5",
-            "d4e5",
-            "c6e5",
-            "f2f4",
-            "e5c6",
-            "f1b5",
-            "g8f6",
-            "b5c6",
-            "b7c6",
-            "d1e2",
-            "f8c5"
-          ],
-          "note": null
-        },
-        {
-          "id": 5,
-          "name": "vs eatwolfrn · Jan 9, 2026",
-          "moves": [
-            "d2d4",
-            "b8c6",
-            "e2e3",
-            "d7d5",
-            "f1b5",
-            "d8d6",
-            "g1f3",
-            "c8g4",
-            "e1g1",
-            "e8c8",
-            "b1c3",
-            "g8f6",
-            "h2h3",
-            "g4f3"
-          ],
-          "note": null
-        },
-        {
-          "id": 3,
-          "name": "vs popol299 · Jan 9, 2026",
-          "moves": [
-            "e2e4",
-            "b8c6",
-            "b1c3",
-            "f7f5",
-            "d2d3",
-            "e7e5",
-            "e4f5",
-            "d7d5",
-            "g2g4",
-            "h7h5",
-            "d1e2",
-            "h5g4"
-          ],
-          "note": null
-        },
-        {
-          "id": 9,
-          "name": "vs Llarza · Jan 9, 2026",
-          "moves": [
-            "e2e4",
-            "b8c6",
-            "d2d3",
-            "d7d5",
-            "g1f3",
-            "e7e5",
-            "f1e2",
-            "g8f6",
-            "b1d2",
-            "f8c5",
-            "e1g1",
-            "e8g8"
-          ],
-          "note": null
-        },
-        {
-          "id": 4,
-          "name": "vs youless · Jan 9, 2026",
-          "moves": [
-            "e2e4",
-            "b8c6",
-            "d2d4",
-            "d7d5",
-            "c2c3",
-            "d5e4",
-            "d1e2",
-            "g8f6",
-            "c1g5",
-            "c8f5",
-            "g5f6",
-            "g7f6"
-          ],
-          "note": null
-        },
-        {
-          "id": 6,
-          "name": "vs JudasKnightly · Jan 9, 2026",
-          "moves": [
-            "e2e4",
-            "b8c6",
-            "d2d4",
-            "d7d5",
-            "e4e5",
-            "c8f5",
-            "c2c3",
-            "e7e6",
-            "g1f3",
-            "f7f6",
-            "f1e2",
-            "d8d7",
-            "c1f4",
-            "g8e7",
-            "b1d2",
-            "e7g6"
-          ],
-          "note": null
-        },
-        {
-          "id": 8,
-          "name": "vs MEDE9X · Jan 9, 2026",
-          "moves": [
-            "e2e4",
-            "b8c6",
-            "g1f3",
-            "d7d5",
-            "e4d5",
-            "d8d5",
-            "b1c3",
-            "d5h5",
-            "f1e2",
-            "c8g4",
-            "e1g1",
-            "e8c8"
-          ],
-          "note": null
         }
       ]
     },
