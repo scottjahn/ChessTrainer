@@ -122,6 +122,12 @@ place. In the trainer:
 An opening with *Show in trainer* unticked, or with no lines, is left out of the
 trainer and the export.
 
+The **London (Aman)** and **King's Indian (Aman)** lines follow Aman Hambleton's
+speedrun games, as collected in
+[chessbrah-speedrun-opening-guides](https://github.com/Dash1971/chessbrah-speedrun-opening-guides).
+The notes are written for this trainer, moves the engine refuted were replaced,
+and lines marked "Book line" come from general theory instead.
+
 ## Calendar
 
 The **Calendar** tab drills white-to-move mate-in-2 positions from a printed
