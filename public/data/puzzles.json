@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-29T02:30:17.706Z",
+  "exportedAt": "2026-12-29T02:31:59.728Z",
   "counts": {
-    "puzzles": 147,
-    "games": 46,
+    "puzzles": 149,
+    "games": 47,
     "openings": 7,
     "lines": 54
   },
@@ -973,6 +973,27 @@
       "heroResult": "win",
       "whiteAccuracy": 61.05,
       "blackAccuracy": 77.42
+    },
+    "65": {
+      "id": 65,
+      "url": "https://www.chess.com/game/daily/1103600186",
+      "event": "",
+      "white": "Codeman56",
+      "black": "scottjahn",
+      "whiteElo": 517,
+      "blackElo": 890,
+      "result": "0-1",
+      "playedAt": "2026-12-26T22:56:18Z",
+      "timeControl": "1/259200",
+      "timeClass": "daily",
+      "eco": "C20",
+      "ecoUrl": "https://www.chess.com/openings/Kings-Pawn-Opening-1...e5",
+      "termination": "scottjahn won by checkmate",
+      "hero": "scottjahn",
+      "heroColor": "b",
+      "heroResult": "win",
+      "whiteAccuracy": 48.77,
+      "blackAccuracy": 73.44
     }
   },
   "openings": [
@@ -6399,6 +6420,62 @@
       "prevSan": "h5",
       "prevUci": "h4h5",
       "note": "Better to take with the knight because g4 doesn't work to kick - it creates an outpost that also wins a tempo on the queen."
+    },
+    {
+      "id": 166,
+      "gameId": 65,
+      "ply": 7,
+      "fen": "r1bqk1nr/pppp1ppp/2nb4/4p2Q/2B1P3/5N2/PPPP1PPP/RNB1K2R b KQkq - 5 4",
+      "sideToMove": "b",
+      "playedSan": "Nh6",
+      "playedUci": "g8h6",
+      "solutionSan": "g6",
+      "solutionUci": "g7g6",
+      "altSolutions": [
+        "d8e7"
+      ],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 11.910270367130316,
+      "evalBefore": {
+        "type": "cp",
+        "value": -28
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -162
+      },
+      "fenPrev": "r1bqk1nr/pppp1ppp/2nb4/4p2Q/4P3/5N2/PPPP1PPP/RNB1KB1R w KQkq - 4 4",
+      "prevSan": "Bc4",
+      "prevUci": "f1c4",
+      "note": "g6 or Qe7 best way to defend f pawn"
+    },
+    {
+      "id": 167,
+      "gameId": 65,
+      "ply": 13,
+      "fen": "r1bq1rk1/pppp1ppp/2n4n/2b1p1NQ/2B1P2P/8/PPPP1PP1/RNB1KR2 b Q - 2 7",
+      "sideToMove": "b",
+      "playedSan": "d6",
+      "playedUci": "d7d6",
+      "solutionSan": "d5",
+      "solutionUci": "d7d5",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 10.796055371603686,
+      "evalBefore": {
+        "type": "cp",
+        "value": 412
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 246
+      },
+      "fenPrev": "r1bq1rk1/pppp1ppp/2n4n/2b1p1NQ/2B1P2P/8/PPPP1PP1/RNB1K2R w KQ - 1 7",
+      "prevSan": "Rf1",
+      "prevUci": "h1f1",
+      "note": "Can't retake with e pawn - leads to trapped queen"
     }
   ]
 }
