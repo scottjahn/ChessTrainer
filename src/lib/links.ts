@@ -16,3 +16,15 @@ export function puzzleUrl(id: number): string {
   const { origin, pathname, search } = window.location;
   return `${origin}${pathname}${search}#/puzzle/${id}`;
 }
+
+/**
+ * chess.com's Game Review for a game, opened at one of its moves. Their `move`
+ * parameter lines up with our zero-based ply: 17...Nd5 is 33 in both. Links
+ * that aren't to a chess.com game come back unchanged.
+ */
+export function gameReviewUrl(url: string, ply: number | null): string {
+  const m = url.match(/^https?:\/\/(?:www\.)?chess\.com\/game\/(live|daily)\/(\d+)/);
+  if (!m) return url;
+  const review = `https://www.chess.com/analysis/game/${m[1]}/${m[2]}/review`;
+  return ply != null && ply >= 0 ? `${review}?move=${ply}` : review;
+}

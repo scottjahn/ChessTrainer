@@ -7,6 +7,7 @@ import { api, type GameDetail } from '../lib/api';
 import { copyText } from '../lib/clipboard';
 import { CLASSIFICATION_META, classifyMove, formatScore, negate, winPercent } from '../lib/classify';
 import { Engine, type EngineLine } from '../lib/engine';
+import { gameReviewUrl } from '../lib/links';
 import { moveLabel, playLine, pvToSan, uciToSan, type LineStep } from '../lib/chessutil';
 import type { AnalysisRow, Classification, Game, Puzzle, Score, Settings } from '../lib/types';
 
@@ -448,7 +449,7 @@ function GameReview({ gameId }: { gameId: number }) {
         <GameStep game={neighbours.prev} label="← Previous" />
         <GameStep game={neighbours.next} label="Next →" />
         <CopyPgnButton pgn={game.pgn} />
-        {game.url?.startsWith('http') && <a className="btn small" href={game.url} target="_blank" rel="noreferrer">chess.com ↗</a>}
+        {game.url?.startsWith('http') && <a className="btn small" href={gameReviewUrl(game.url, editPly ?? viewPly)} target="_blank" rel="noreferrer">chess.com ↗</a>}
       </div>
 
       {error && <div className="banner err">{error}</div>}
