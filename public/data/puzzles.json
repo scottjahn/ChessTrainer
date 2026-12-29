@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-23T01:15:30.803Z",
+  "exportedAt": "2026-12-29T02:30:17.706Z",
   "counts": {
     "puzzles": 147,
     "games": 46,
     "openings": 7,
-    "lines": 52
+    "lines": 54
   },
   "games": {
     "1": {
@@ -1501,6 +1501,52 @@
             "f3d4"
           ],
           "note": "Black is cramped. Pin with Bb5 and develop."
+        },
+        {
+          "id": 56,
+          "name": "3…d6 — 4…Bg4",
+          "moves": [
+            "e2e4",
+            "e7e5",
+            "g1f3",
+            "b8c6",
+            "d2d4",
+            "d7d6",
+            "f1b5",
+            "c8g4",
+            "b1c3",
+            "e5d4",
+            "d1d4",
+            "g4d7",
+            "b5c6",
+            "b7c6",
+            "c1e3"
+          ],
+          "note": "Ignore the pin and develop. Qxd4 is safe because the c6 knight is pinned; once …Bd7 unpins it, take on c6. If …Bxf3 instead, Bxc6+ comes first."
+        },
+        {
+          "id": 55,
+          "name": "3…d6 — 4…exd4",
+          "moves": [
+            "e2e4",
+            "e7e5",
+            "g1f3",
+            "b8c6",
+            "d2d4",
+            "d7d6",
+            "f1b5",
+            "e5d4",
+            "f3d4",
+            "c8d7",
+            "b1c3",
+            "g8f6",
+            "e1g1",
+            "f8e7",
+            "d4c6",
+            "b7c6",
+            "b5d3"
+          ],
+          "note": "Black takes first. Nxd4 hits the pinned c6 knight, so …Bd7 comes next. Castle, trade on c6, then Bd3 guards e4 and f4 follows."
         },
         {
           "id": 46,
