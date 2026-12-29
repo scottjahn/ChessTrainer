@@ -122,7 +122,7 @@ place. In the trainer:
 An opening with *Show in trainer* unticked, or with no lines, is left out of the
 trainer and the export.
 
-The **London (Aman)** and **King's Indian (Aman)** lines follow Aman Hambleton's
+The **London (Aman)**, **King's Indian (Aman)** and **Pirc (Aman)** lines follow Aman Hambleton's
 speedrun games, as collected in
 [chessbrah-speedrun-opening-guides](https://github.com/Dash1971/chessbrah-speedrun-opening-guides).
 The notes are written for this trainer, moves the engine refuted were replaced,
