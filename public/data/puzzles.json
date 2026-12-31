@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-29T04:18:47.915Z",
+  "exportedAt": "2026-12-31T22:00:38.391Z",
   "counts": {
-    "puzzles": 149,
-    "games": 47,
+    "puzzles": 178,
+    "games": 52,
     "openings": 10,
     "lines": 148
   },
@@ -994,6 +994,111 @@
       "heroResult": "win",
       "whiteAccuracy": 48.77,
       "blackAccuracy": 73.44
+    },
+    "66": {
+      "id": 66,
+      "url": "https://www.chess.com/game/live/191130605124",
+      "event": "Live Chess",
+      "white": "Scheissenbergg",
+      "black": "CubanQueensReaper",
+      "whiteElo": 1301,
+      "blackElo": 1387,
+      "result": "1/2-1/2",
+      "playedAt": "2026-12-28T23:37:36Z",
+      "timeControl": "600+5",
+      "timeClass": "rapid",
+      "eco": "D35",
+      "ecoUrl": "https://www.chess.com/openings/Queens-Gambit-Declined-Harrwitz-Attack",
+      "termination": "Game drawn by insufficient material",
+      "hero": "CubanQueensReaper",
+      "heroColor": "b",
+      "heroResult": "draw",
+      "whiteAccuracy": 72.8,
+      "blackAccuracy": 75.4
+    },
+    "67": {
+      "id": 67,
+      "url": "https://www.chess.com/game/daily/1082241484",
+      "event": "",
+      "white": "scottjahn",
+      "black": "LauridsJC",
+      "whiteElo": 878,
+      "blackElo": 950,
+      "result": "0-1",
+      "playedAt": "2026-12-06T18:48:23Z",
+      "timeControl": "1/259200",
+      "timeClass": "daily",
+      "eco": "C45",
+      "ecoUrl": "https://www.chess.com/openings/Scotch-Game-3...exd4-4.Nxd4-g6",
+      "termination": "LauridsJC won by resignation",
+      "hero": "scottjahn",
+      "heroColor": "w",
+      "heroResult": "loss",
+      "whiteAccuracy": 60.86,
+      "blackAccuracy": 66.69
+    },
+    "68": {
+      "id": 68,
+      "url": "https://www.chess.com/game/daily/1103600214",
+      "event": "",
+      "white": "Codeman56",
+      "black": "scottjahn",
+      "whiteElo": 512,
+      "blackElo": 881,
+      "result": "0-1",
+      "playedAt": "2026-12-26T22:56:21Z",
+      "timeControl": "1/259200",
+      "timeClass": "daily",
+      "eco": "C24",
+      "ecoUrl": "https://www.chess.com/openings/Bishops-Opening-Berlin-Defense",
+      "termination": "scottjahn won by checkmate",
+      "hero": "scottjahn",
+      "heroColor": "b",
+      "heroResult": "win",
+      "whiteAccuracy": null,
+      "blackAccuracy": null
+    },
+    "69": {
+      "id": 69,
+      "url": "https://www.chess.com/analysis/collection/oliver-scott-otb-2csQHsdL2/48gZdiECEz/analysis",
+      "event": "?",
+      "white": "Oliver Jahn",
+      "black": "Scott Jahn",
+      "whiteElo": null,
+      "blackElo": null,
+      "result": "0-1",
+      "playedAt": "2026-12-30T00:00:00Z",
+      "timeControl": null,
+      "timeClass": null,
+      "eco": null,
+      "ecoUrl": null,
+      "termination": null,
+      "hero": "Scott Jahn",
+      "heroColor": "b",
+      "heroResult": "win",
+      "whiteAccuracy": null,
+      "blackAccuracy": null
+    },
+    "70": {
+      "id": 70,
+      "url": "https://www.chess.com/game/daily/1081664542",
+      "event": "",
+      "white": "timbajimba",
+      "black": "scottjahn",
+      "whiteElo": 857,
+      "blackElo": 866,
+      "result": "1-0",
+      "playedAt": "2026-12-06T01:35:55Z",
+      "timeControl": "1/259200",
+      "timeClass": "daily",
+      "eco": "D00",
+      "ecoUrl": "https://www.chess.com/openings/Queens-Pawn-Opening-Accelerated-London-Steinitz-Countergambit-3.e3-Nc6-4.c3-Qb6",
+      "termination": "timbajimba won by resignation",
+      "hero": "scottjahn",
+      "heroColor": "b",
+      "heroResult": "loss",
+      "whiteAccuracy": 82.54,
+      "blackAccuracy": 78.27
     }
   },
   "openings": [
@@ -8682,6 +8787,823 @@
       "prevSan": "Rf1",
       "prevUci": "h1f1",
       "note": "Can't retake with e pawn - leads to trapped queen"
+    },
+    {
+      "id": 169,
+      "gameId": 66,
+      "ply": 33,
+      "fen": "r2q1rk1/1pp2pp1/p1b1pn1p/7P/2BP1B2/2P1P2R/P1Q1KPP1/R7 b - - 2 17",
+      "sideToMove": "b",
+      "playedSan": "Nd5",
+      "playedUci": "f6d5",
+      "solutionSan": "Bxg2",
+      "solutionUci": "c6g2",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 11.439020770704417,
+      "evalBefore": {
+        "type": "cp",
+        "value": 116
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -10
+      },
+      "fenPrev": "r2q1rk1/1pp2pp1/p1b1pn1p/7P/2BP1B2/2P1P3/P1Q1KPP1/R6R w - - 1 17",
+      "prevSan": "Rh3",
+      "prevUci": "h1h3",
+      "note": "Grab the hanging b pawn - no worry about losing our h pawn, Rg3 gives up their h pawn after Be4 chases the queen"
+    },
+    {
+      "id": 170,
+      "gameId": 66,
+      "ply": 43,
+      "fen": "r4r1k/1pp1q1p1/p3ppQp/3b3P/3P1B2/2P1P1R1/P3KPP1/R7 b - - 3 22",
+      "sideToMove": "b",
+      "playedSan": "Qf7",
+      "playedUci": "e7f7",
+      "solutionSan": "e5",
+      "solutionUci": "e6e5",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 27.22292924219402,
+      "evalBefore": {
+        "type": "cp",
+        "value": 370
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 26
+      },
+      "fenPrev": "r4r1k/1pp1q1p1/p3pp1p/3b3P/3P1B2/2P1P1R1/P1Q1KPP1/R7 w - - 2 22",
+      "prevSan": "Qg6",
+      "prevUci": "c2g6",
+      "note": "Traps the bishop"
+    },
+    {
+      "id": 171,
+      "gameId": 66,
+      "ply": 85,
+      "fen": "2b5/1p6/p1p1rk1p/P3p2P/8/2P1PP2/5KP1/3R4 b - - 9 43",
+      "sideToMove": "b",
+      "playedSan": "Kg5",
+      "playedUci": "f6g5",
+      "solutionSan": "Ke7",
+      "solutionUci": "f6e7",
+      "altSolutions": [
+        "e6e8"
+      ],
+      "continuation": [],
+      "classification": "blunder",
+      "wpLoss": 43.53251660353361,
+      "evalBefore": {
+        "type": "cp",
+        "value": 369
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -156
+      },
+      "fenPrev": "2b5/1p6/p1p1rk1p/P3p2P/8/2P1PP2/5KP1/1R6 w - - 8 43",
+      "prevSan": "Rd1",
+      "prevUci": "b1d1",
+      "note": "Need to move king to defend d8 square or move rook out the way so the bishop doesn't get trapped"
+    },
+    {
+      "id": 172,
+      "gameId": 66,
+      "ply": 111,
+      "fen": "8/7k/p6p/Pp2R3/2p5/4PP2/2r3P1/5K2 b - - 2 56",
+      "sideToMove": "b",
+      "playedSan": "Ra2",
+      "playedUci": "c2a2",
+      "solutionSan": "b4",
+      "solutionUci": "b5b4",
+      "altSolutions": [
+        "c4c3"
+      ],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 18.809066476649946,
+      "evalBefore": {
+        "type": "cp",
+        "value": 573
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 235
+      },
+      "fenPrev": "8/7k/p6p/Pp2R3/2p5/4PP2/2r1K1P1/8 w - - 1 56",
+      "prevSan": "Kf1",
+      "prevUci": "e2f1",
+      "note": "Don't need to move rook - keep pushing pawns"
+    },
+    {
+      "id": 173,
+      "gameId": 66,
+      "ply": 117,
+      "fen": "8/2R5/p5kp/rp6/2p2P2/4P3/6P1/5K2 b - - 0 59",
+      "sideToMove": "b",
+      "playedSan": "Ra4",
+      "playedUci": "a5a4",
+      "solutionSan": "Ra2",
+      "solutionUci": "a5a2",
+      "altSolutions": [
+        "b5b4"
+      ],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 17.82950166889036,
+      "evalBefore": {
+        "type": "cp",
+        "value": 393
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 146
+      },
+      "fenPrev": "8/2R5/p5kp/rp6/2p5/4PP2/6P1/5K2 w - - 0 59",
+      "prevSan": "f4",
+      "prevUci": "f3f4",
+      "note": "Better to abandon the c pawn and push the b pawn"
+    },
+    {
+      "id": 174,
+      "gameId": 66,
+      "ply": 121,
+      "fen": "8/2R5/p5kp/1p6/2p1PPP1/r7/8/5K2 b - - 0 61",
+      "sideToMove": "b",
+      "playedSan": "a5",
+      "playedUci": "a6a5",
+      "solutionSan": "Rf3+",
+      "solutionUci": "a3f3",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 27.91471473147451,
+      "evalBefore": {
+        "type": "cp",
+        "value": 474
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 79
+      },
+      "fenPrev": "8/2R5/p5kp/1p6/2p2PP1/r3P3/8/5K2 w - - 1 61",
+      "prevSan": "e4",
+      "prevUci": "e3e4",
+      "note": "Had an opportunity to win the f pawn with check, which would quickly have the rest of the pawns fall"
+    },
+    {
+      "id": 175,
+      "gameId": 66,
+      "ply": 125,
+      "fen": "8/5k2/7R/pp6/2p1PPP1/r7/8/5K2 b - - 0 63",
+      "sideToMove": "b",
+      "playedSan": "c3",
+      "playedUci": "c4c3",
+      "solutionSan": "b4",
+      "solutionUci": "b5b4",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 20.98986006332612,
+      "evalBefore": {
+        "type": "cp",
+        "value": 591
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 215
+      },
+      "fenPrev": "8/5k2/2R4p/pp6/2p1PPP1/r7/8/5K2 w - - 2 63",
+      "prevSan": "Rxh6",
+      "prevUci": "c6h6",
+      "note": "better to push the b pawn to keep the opportunity to check the king and win f pawn alive"
+    },
+    {
+      "id": 176,
+      "gameId": 66,
+      "ply": 151,
+      "fen": "2r3k1/4PPP1/8/p7/8/8/1p2K3/8 b - - 0 76",
+      "sideToMove": "b",
+      "playedSan": "Kxg7",
+      "playedUci": "g8g7",
+      "solutionSan": "Kxf7",
+      "solutionUci": "g8f7",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 49.65904764172603,
+      "evalBefore": {
+        "type": "cp",
+        "value": 1542
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 0
+      },
+      "fenPrev": "2r3k1/4P1P1/5P2/p7/8/8/1p2K3/8 w - - 1 76",
+      "prevSan": "f7+",
+      "prevUci": "f6f7",
+      "note": "have to capture the middle pawn here to be able to stop both remaining pawns from promoting"
+    },
+    {
+      "id": 177,
+      "gameId": 67,
+      "ply": 12,
+      "fen": "r1bqk2r/pppp1pbp/2n2np1/8/2BNP3/2N5/PPP2PPP/R1BQK2R w KQkq - 4 7",
+      "sideToMove": "w",
+      "playedSan": "Be3",
+      "playedUci": "c1e3",
+      "solutionSan": "Nxc6",
+      "solutionUci": "d4c6",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 18.172430179107266,
+      "evalBefore": {
+        "type": "cp",
+        "value": 222
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 13
+      },
+      "fenPrev": "r1bqkb1r/pppp1p1p/2n2np1/8/2BNP3/2N5/PPP2PPP/R1BQK2R b KQkq - 3 6",
+      "prevSan": "Bg7",
+      "prevUci": "f8g7",
+      "note": "Allows to capture, doubling pawns, and then push e6 to threaten the knight"
+    },
+    {
+      "id": 179,
+      "gameId": 67,
+      "ply": 28,
+      "fen": "r4rk1/pq3pbp/1p3np1/2p1n3/4P3/1BN1B2P/PPP2PP1/R2QR1K1 w - - 0 15",
+      "sideToMove": "w",
+      "playedSan": "Bf4",
+      "playedUci": "e3f4",
+      "solutionSan": "f4",
+      "solutionUci": "f2f4",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 15.617337081167136,
+      "evalBefore": {
+        "type": "cp",
+        "value": 456
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 213
+      },
+      "fenPrev": "r4rk1/pN1q1pbp/1p3np1/2p1n3/4P3/1BN1B2P/PPP2PP1/R2QR1K1 b - - 0 14",
+      "prevSan": "Qxb7",
+      "prevUci": "d7b7",
+      "note": "Better to attack the knight with a pawn"
+    },
+    {
+      "id": 180,
+      "gameId": 67,
+      "ply": 32,
+      "fen": "r4rk1/pq3pbp/1pn3p1/2pB3n/4PB2/2N4P/PPP2PP1/R2QR1K1 w - - 4 17",
+      "sideToMove": "w",
+      "playedSan": "Be3",
+      "playedUci": "f4e3",
+      "solutionSan": "Bd6",
+      "solutionUci": "f4d6",
+      "altSolutions": [
+        "f4h2",
+        "f4g5"
+      ],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 14.194410079652101,
+      "evalBefore": {
+        "type": "cp",
+        "value": 391
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 188
+      },
+      "fenPrev": "r4rk1/pq3pbp/1p4p1/2pBn2n/4PB2/2N4P/PPP2PP1/R2QR1K1 b - - 3 16",
+      "prevSan": "Nc6",
+      "prevUci": "e5c6",
+      "note": "Move bishop, winning a tempo on the rook, then push the pawn to defend it"
+    },
+    {
+      "id": 181,
+      "gameId": 67,
+      "ply": 36,
+      "fen": "r4rk1/p1q2p1p/1pn3p1/2pBb2n/4P3/2N1B2P/PPPQ1PP1/R3R1K1 w - - 8 19",
+      "sideToMove": "w",
+      "playedSan": "g3",
+      "playedUci": "g2g3",
+      "solutionSan": "Nb5",
+      "solutionUci": "c3b5",
+      "altSolutions": [
+        "f2f4"
+      ],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 14.110512771364213,
+      "evalBefore": {
+        "type": "cp",
+        "value": 381
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 182
+      },
+      "fenPrev": "r4rk1/pq3p1p/1pn3p1/2pBb2n/4P3/2N1B2P/PPPQ1PP1/R3R1K1 b - - 7 18",
+      "prevSan": "Qc7",
+      "prevUci": "b7c7",
+      "note": "Don't need to super snorkel if queen is not in front. Better to win a tempo on the queen or push the f pawn to attack"
+    },
+    {
+      "id": 182,
+      "gameId": 67,
+      "ply": 40,
+      "fen": "3r1rk1/p2q1p1p/1pn3p1/1NpBb2n/4P3/4B1PP/PPPQ1P2/R3R1K1 w - - 3 21",
+      "sideToMove": "w",
+      "playedSan": "c3",
+      "playedUci": "c2c3",
+      "solutionSan": "Kg2",
+      "solutionUci": "g1g2",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 12.162841540721203,
+      "evalBefore": {
+        "type": "cp",
+        "value": 165
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 28
+      },
+      "fenPrev": "3r1rk1/p1q2p1p/1pn3p1/1NpBb2n/4P3/4B1PP/PPPQ1P2/R3R1K1 b - - 2 20",
+      "prevSan": "Qd7",
+      "prevUci": "c7d7",
+      "note": "Have to defend hanging h pawn"
+    },
+    {
+      "id": 183,
+      "gameId": 67,
+      "ply": 46,
+      "fen": "3r1rk1/p4p1p/1pn2np1/1NpB4/4P3/2P3Pq/PP1Q1P2/R3R1K1 w - - 0 24",
+      "sideToMove": "w",
+      "playedSan": "c4",
+      "playedUci": "c3c4",
+      "solutionSan": "Qg5",
+      "solutionUci": "d2g5",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "blunder",
+      "wpLoss": 30.235031343166185,
+      "evalBefore": {
+        "type": "cp",
+        "value": -103
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -585
+      },
+      "fenPrev": "3r1rk1/p4p1p/1pn2Bp1/1NpB3n/4P3/2P3Pq/PP1Q1P2/R3R1K1 b - - 0 23",
+      "prevSan": "Nxf6",
+      "prevUci": "h5f6",
+      "note": "Knight on c file is already hanging - this relieves the pin and attacks the other hanging knight in one move."
+    },
+    {
+      "id": 184,
+      "gameId": 67,
+      "ply": 48,
+      "fen": "3r1rk1/p4p1p/1pn3p1/1NpB4/2P1P1n1/6Pq/PP1Q1P2/R3R1K1 w - - 1 25",
+      "sideToMove": "w",
+      "playedSan": "Qf4",
+      "playedUci": "d2f4",
+      "solutionSan": "f3",
+      "solutionUci": "f2f3",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "blunder",
+      "wpLoss": 40.080498835370456,
+      "evalBefore": {
+        "type": "cp",
+        "value": -15
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -644
+      },
+      "fenPrev": "3r1rk1/p4p1p/1pn2np1/1NpB4/2P1P3/6Pq/PP1Q1P2/R3R1K1 b - - 0 24",
+      "prevSan": "Ng4",
+      "prevUci": "f6g4",
+      "note": "f3 stops the checkmate threat and kicks the knight"
+    },
+    {
+      "id": 185,
+      "gameId": 67,
+      "ply": 54,
+      "fen": "3r1rk1/p4p1p/1p4p1/1NpB4/2P1PQn1/6P1/PPn2P1q/3RRK2 w - - 7 28",
+      "sideToMove": "w",
+      "playedSan": "Bxf7+",
+      "playedUci": "d5f7",
+      "solutionSan": "Qxg4",
+      "solutionUci": "f4g4",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "blunder",
+      "wpLoss": 80.21761748874215,
+      "evalBefore": {
+        "type": "cp",
+        "value": 526
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -695
+      },
+      "fenPrev": "3r1rk1/p4p1p/1p4p1/1NpB4/1nP1PQn1/6P1/PP3P1q/3RRK2 b - - 6 27",
+      "prevSan": "Nc2",
+      "prevUci": "b4c2",
+      "note": "Trade rook for two knights and stop the checkmate threat"
+    },
+    {
+      "id": 186,
+      "gameId": 68,
+      "ply": 11,
+      "fen": "rnbqk2r/ppp2ppp/8/2bp4/4n1N1/1B6/PPPP1PPP/RNBQK2R b KQkq - 1 6",
+      "sideToMove": "b",
+      "playedSan": "O-O",
+      "playedUci": "e8g8",
+      "solutionSan": "Qh4",
+      "solutionUci": "d8h4",
+      "altSolutions": [],
+      "continuation": [
+        "g2g3",
+        "h4g4",
+        "d1g4",
+        "c8g4"
+      ],
+      "classification": "miss",
+      "wpLoss": 16.763297901332137,
+      "evalBefore": {
+        "type": "cp",
+        "value": 496
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 222
+      },
+      "fenPrev": "rnbqk2r/ppp2ppp/8/2bpN3/4n3/1B6/PPPP1PPP/RNBQK2R w KQkq - 0 6",
+      "prevSan": "Ng4",
+      "prevUci": "e5g4",
+      "note": null
+    },
+    {
+      "id": 187,
+      "gameId": 68,
+      "ply": 13,
+      "fen": "rnbq1rk1/ppp2ppp/8/2bp4/4n1N1/1B3Q2/PPPP1PPP/RNB1K2R b KQ - 3 7",
+      "sideToMove": "b",
+      "playedSan": "Re8",
+      "playedUci": "f8e8",
+      "solutionSan": "Bxg4",
+      "solutionUci": "c8g4",
+      "altSolutions": [],
+      "continuation": [
+        "f3f4",
+        "e4f2",
+        "d2d4",
+        "f2h1"
+      ],
+      "classification": "mistake",
+      "wpLoss": 14.697963961815717,
+      "evalBefore": {
+        "type": "cp",
+        "value": 942
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 417
+      },
+      "fenPrev": "rnbq1rk1/ppp2ppp/8/2bp4/4n1N1/1B6/PPPP1PPP/RNBQK2R w KQ - 2 7",
+      "prevSan": "Qf3",
+      "prevUci": "d1f3",
+      "note": null
+    },
+    {
+      "id": 188,
+      "gameId": 69,
+      "ply": 23,
+      "fen": "r1bq1rk1/p4ppp/2p5/1p1pb3/4n3/N1P5/PPB2PPP/R1BQK2R b KQ - 1 12",
+      "sideToMove": "b",
+      "playedSan": "Bb7",
+      "playedUci": "c8b7",
+      "solutionSan": "Qh4",
+      "solutionUci": "d8h4",
+      "altSolutions": [
+        "e4c3"
+      ],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 16.555775269542124,
+      "evalBefore": {
+        "type": "cp",
+        "value": 541
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 249
+      },
+      "fenPrev": "r1bq1rk1/p4ppp/2p5/1p1pb3/4n3/NBP5/PP3PPP/R1BQK2R w KQ - 0 12",
+      "prevSan": "Bc2",
+      "prevUci": "b3c2",
+      "note": "Qh4 - threatens checkmate on f2. Nxc3 sac - wins the a rook after bxc3 Bxc3"
+    },
+    {
+      "id": 189,
+      "gameId": 69,
+      "ply": 47,
+      "fen": "3r2k1/B5pp/2p2p2/4b3/1PN1p3/7P/PP3PP1/5K2 b - - 0 24",
+      "sideToMove": "b",
+      "playedSan": "Bb8",
+      "playedUci": "e5b8",
+      "solutionSan": "Ra8",
+      "solutionUci": "d8a8",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 21.344943688279024,
+      "evalBefore": {
+        "type": "cp",
+        "value": 369
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 90
+      },
+      "fenPrev": "3r2k1/B5pp/2p2p2/4b3/1PN1p3/7P/PP3PP1/5rK1 w - - 0 24",
+      "prevSan": "Kxf1",
+      "prevUci": "g1f1",
+      "note": "Wins the a pawn"
+    },
+    {
+      "id": 190,
+      "gameId": 69,
+      "ply": 49,
+      "fen": "1b1r2k1/6pp/1Bp2p2/8/1PN1p3/7P/PP3PP1/5K2 b - - 2 25",
+      "sideToMove": "b",
+      "playedSan": "Rd3",
+      "playedUci": "d8d3",
+      "solutionSan": "Rd1+",
+      "solutionUci": "d8d1",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 14.505546390035207,
+      "evalBefore": {
+        "type": "cp",
+        "value": 222
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 53
+      },
+      "fenPrev": "1b1r2k1/B5pp/2p2p2/8/1PN1p3/7P/PP3PP1/5K2 w - - 1 25",
+      "prevSan": "Bb6",
+      "prevUci": "a7b6",
+      "note": "Deliver check with the rook"
+    },
+    {
+      "id": 191,
+      "gameId": 69,
+      "ply": 51,
+      "fen": "1b4k1/6pp/1Bp2p2/8/1P2p3/3rN2P/PP3PP1/5K2 b - - 4 26",
+      "sideToMove": "b",
+      "playedSan": "g6",
+      "playedUci": "g7g6",
+      "solutionSan": "Rd2",
+      "solutionUci": "d3d2",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 11.295290098994798,
+      "evalBefore": {
+        "type": "cp",
+        "value": 348
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 192
+      },
+      "fenPrev": "1b4k1/6pp/1Bp2p2/8/1PN1p3/3r3P/PP3PP1/5K2 w - - 3 26",
+      "prevSan": "Ne3",
+      "prevUci": "c4e3",
+      "note": "Wins either the a or b pawn"
+    },
+    {
+      "id": 192,
+      "gameId": 69,
+      "ply": 59,
+      "fen": "1b4k1/7p/1Bp3p1/5p2/1P2p3/7P/PPN1KPP1/r7 b - - 5 30",
+      "sideToMove": "b",
+      "playedSan": "Rb1",
+      "playedUci": "a1b1",
+      "solutionSan": "Rxa2",
+      "solutionUci": "a1a2",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 16.769575227089916,
+      "evalBefore": {
+        "type": "cp",
+        "value": 426
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 180
+      },
+      "fenPrev": "1b4k1/7p/1Bp3p1/5p2/1P2p3/7P/PP2KPP1/r3N3 w - - 4 30",
+      "prevSan": "Nc2",
+      "prevUci": "e1c2",
+      "note": null
+    },
+    {
+      "id": 193,
+      "gameId": 70,
+      "ply": 51,
+      "fen": "2rr2k1/pp3ppp/4p3/1q6/1Pp1P3/P2nBP2/1P2Q1PP/1K1R3R b - - 0 26",
+      "sideToMove": "b",
+      "playedSan": "b6",
+      "playedUci": "b7b6",
+      "solutionSan": "a5",
+      "solutionUci": "a7a5",
+      "altSolutions": [],
+      "continuation": [
+        "b4a5",
+        "c4c3"
+      ],
+      "classification": "miss",
+      "wpLoss": 12.765408839559711,
+      "evalBefore": {
+        "type": "cp",
+        "value": 519
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 289
+      },
+      "fenPrev": "2rr2k1/pp3ppp/4p3/1q6/1bp1P3/P1PnBP2/1P2Q1PP/1K1R3R w - - 0 26",
+      "prevSan": "cxb4",
+      "prevUci": "c3b4",
+      "note": "sac the a pawn to attack the pinned b pawn"
+    },
+    {
+      "id": 194,
+      "gameId": 70,
+      "ply": 53,
+      "fen": "2rr2k1/p4ppp/1p2p3/1q6/1Pp1P3/P2n1P2/1P1BQ1PP/1K1R3R b - - 1 27",
+      "sideToMove": "b",
+      "playedSan": "Qa4",
+      "playedUci": "b5a4",
+      "solutionSan": "Nxb2",
+      "solutionUci": "d3b2",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 27.16135956603391,
+      "evalBefore": {
+        "type": "cp",
+        "value": 633
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 156
+      },
+      "fenPrev": "2rr2k1/p4ppp/1p2p3/1q6/1Pp1P3/P2nBP2/1P2Q1PP/1K1R3R w - - 0 27",
+      "prevSan": "Bd2",
+      "prevUci": "e3d2",
+      "note": "If Kxb2, c3+ wins the queen. If Rc1, you can jump back to d3"
+    },
+    {
+      "id": 196,
+      "gameId": 70,
+      "ply": 55,
+      "fen": "2rr2k1/p4ppp/1p2p3/8/qPp1P3/P2nBP2/1P2Q1PP/1K1R3R b - - 3 28",
+      "sideToMove": "b",
+      "playedSan": "Qb3",
+      "playedUci": "a4b3",
+      "solutionSan": "a5",
+      "solutionUci": "a7a5",
+      "altSolutions": [
+        "a4b5",
+        "d3b2"
+      ],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 24.840283175127887,
+      "evalBefore": {
+        "type": "cp",
+        "value": 336
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 29
+      },
+      "fenPrev": "2rr2k1/p4ppp/1p2p3/8/qPp1P3/P2n1P2/1P1BQ1PP/1K1R3R w - - 2 28",
+      "prevSan": "Be3",
+      "prevUci": "d2e3",
+      "note": "Pawn break against enemy king"
+    },
+    {
+      "id": 197,
+      "gameId": 70,
+      "ply": 65,
+      "fen": "2r3k1/3r1ppp/p3p3/1pB5/1Pp1P3/P1Kn1P2/1P1R2PP/7R b - - 1 33",
+      "sideToMove": "b",
+      "playedSan": "Ne5",
+      "playedUci": "d3e5",
+      "solutionSan": "Nxc5",
+      "solutionUci": "d3c5",
+      "altSolutions": [
+        "a6a5"
+      ],
+      "continuation": [],
+      "classification": "blunder",
+      "wpLoss": 21.116552696147032,
+      "evalBefore": {
+        "type": "cp",
+        "value": 55
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -181
+      },
+      "fenPrev": "2r3k1/3r1ppp/p3p3/1pB5/1Pp1P3/P1Kn1P2/1P4PP/3R3R w - - 0 33",
+      "prevSan": "Rd2",
+      "prevUci": "d1d2",
+      "note": "End up 1 pawn up after exchanges"
+    },
+    {
+      "id": 198,
+      "gameId": 70,
+      "ply": 73,
+      "fen": "6k1/5ppp/p1r1p3/Bp6/1Pp1P3/P1Kn1P2/1P1R2PP/8 b - - 4 37",
+      "sideToMove": "b",
+      "playedSan": "Rd6",
+      "playedUci": "c6d6",
+      "solutionSan": "f6",
+      "solutionUci": "f7f6",
+      "altSolutions": [
+        "h7h5",
+        "h7h6"
+      ],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 19.603089906962474,
+      "evalBefore": {
+        "type": "cp",
+        "value": 0
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -225
+      },
+      "fenPrev": "6k1/5ppp/pBr1p3/1p6/1Pp1P3/P1Kn1P2/1P1R2PP/8 w - - 3 37",
+      "prevSan": "Ba5",
+      "prevUci": "b6a5",
+      "note": "back rank is at risk, need to open up an escape square"
+    },
+    {
+      "id": 199,
+      "gameId": 70,
+      "ply": 87,
+      "fen": "6k1/5ppp/p3p3/B7/1P1KP3/n4P2/6PP/8 b - - 1 44",
+      "sideToMove": "b",
+      "playedSan": "Nc2+",
+      "playedUci": "a3c2",
+      "solutionSan": "Kf8",
+      "solutionUci": "g8f8",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 19.291627043079473,
+      "evalBefore": {
+        "type": "cp",
+        "value": -176
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -470
+      },
+      "fenPrev": "6k1/5ppp/p3p3/B7/1P2P3/n1K2P2/6PP/8 w - - 0 44",
+      "prevSan": "Kd4",
+      "prevUci": "c3d4",
+      "note": "Need to start moving the king towards the passed pawn - giving check only wins a tempo for the king in a direction it wants to go anyway"
     }
   ]
 }
