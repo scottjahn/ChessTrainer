@@ -65,6 +65,15 @@ them off on forks), then follow [Publishing](#publishing).
    override it, add a note if you want one, and save.
 5. Back in the library, press **Export puzzles.json**.
 
+### Asking Claude about a move
+
+Select a move, or open it as a puzzle, and press **Ask Claude** when the
+engine's choice makes no sense to you. Stockfish searches the position for its
+top three moves and for the best reply to the move you played; pick the move you
+expected and it answers that one too. **Copy & open Claude** puts all of it on
+the clipboard as a question and opens a new claude.ai chat with it filled in.
+There is no API key involved: it uses your own Claude account.
+
 ### Alternative answers
 
 Opening a puzzle searches its position again for the engine's top three moves.

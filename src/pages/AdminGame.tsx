@@ -1,6 +1,7 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { Chess } from 'chess.js';
+import { AskClaude } from '../components/AskClaude';
 import { Board } from '../components/Board';
 import { ClassPill, formatDate, formatTimeControl } from '../components/bits';
 import { api, type GameDetail } from '../lib/api';
@@ -56,6 +57,8 @@ function GameReview({ gameId }: { gameId: number }) {
   const [cursor, setCursor] = useState(0);
   const [candidates, setCandidates] = useState<EngineLine[] | null>(null);
   const [lineBusy, setLineBusy] = useState(false);
+  // The move the Ask Claude panel is open for; it hides on any other move.
+  const [askPly, setAskPly] = useState<number | null>(null);
   const [progress, setProgress] = useState<Progress | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [status, setStatus] = useState<string | null>(null);
@@ -96,6 +99,15 @@ function GameReview({ gameId }: { gameId: number }) {
       engineRef.current = null;
     };
   }, [gameId]);
+
+  const searchDepth = settings?.depth;
+  const searchForClaude = useCallback(
+    async (fen: string, multipv: number) => {
+      if (!searchDepth) throw new Error('Settings have not loaded yet');
+      return getEngine().analyse(fen, searchDepth, multipv);
+    },
+    [searchDepth]
+  );
 
   /* ------------------------------------------------------------- analysis */
 
@@ -398,6 +410,17 @@ function GameReview({ gameId }: { gameId: number }) {
 
   const { game, plies } = detail;
   const editing = editPly != null;
+  const currentPly = editPly ?? viewPly;
+  const askButton = (
+    <button
+      className={editing ? undefined : 'small'}
+      disabled={!!progress}
+      title={progress ? 'Wait for the game analysis to finish' : 'Ask why the engine recommends its move here'}
+      onClick={() => setAskPly(currentPly)}
+    >
+      Ask Claude
+    </button>
+  );
   // The answer and everything after it, replayed from the puzzle position.
   const fullLine = editing && draft?.uci ? [draft.uci, ...draft.line] : [];
   const lineSteps = editing ? playLine(plies[editPly].fenBefore, fullLine) : [];
@@ -592,6 +615,7 @@ function GameReview({ gameId }: { gameId: number }) {
               onToggleAlt={() => setAddingAlt((v) => !v)}
               onRemoveAlt={(uci) =>
                 setDraft((d) => (d ? { ...d, alts: d.alts.filter((a) => a !== uci) } : d))}
+              askButton={askButton}
               onCancel={stopEdit}
               onSave={savePuzzle}
               existing={puzzles.find((p) => p.ply === editPly)}
@@ -614,12 +638,24 @@ function GameReview({ gameId }: { gameId: number }) {
                 {viewPly < 0 ? 'Starting position' : `${moveLabel(viewPly)} ${plies[viewPly].san}`}
               </span>
               <div className="spacer" />
+              {viewPly >= 0 && askButton}
               {viewPly >= 0 && (
                 <button className="small" onClick={() => startEdit(viewPly)}>
                   Make this a puzzle
                 </button>
               )}
             </div>
+          )}
+
+          {askPly != null && askPly === currentPly && (
+            <AskClaude
+              key={askPly}
+              plies={plies}
+              ply={askPly}
+              hero={game.hero_color}
+              search={searchForClaude}
+              onClose={() => setAskPly(null)}
+            />
           )}
 
           <FlaggedList
@@ -728,6 +764,7 @@ function PuzzleEditor({
   steps,
   cursor,
   lineBusy,
+  askButton,
   onNote,
   onUseBest,
   onToggleCandidate,
@@ -751,6 +788,7 @@ function PuzzleEditor({
   steps: LineStep[];
   cursor: number;
   lineBusy: boolean;
+  askButton: ReactNode;
   onToggleCandidate: (uci: string) => void;
   onCursor: (index: number) => void;
   onExtend: () => void;
@@ -893,6 +931,7 @@ function PuzzleEditor({
           {existing ? 'Update puzzle' : 'Save puzzle'}
         </button>
         <button onClick={onUseBest} disabled={!row?.best_uci}>Use engine move</button>
+        {askButton}
         <button className="ghost" onClick={onCancel}>Cancel</button>
       </div>
     </div>
