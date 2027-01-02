@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "exportedAt": "2027-01-02T01:50:41.096Z",
+  "exportedAt": "2027-01-02T02:42:40.099Z",
   "counts": {
-    "puzzles": 179,
-    "games": 53,
+    "puzzles": 188,
+    "games": 54,
     "openings": 10,
     "lines": 148
   },
@@ -1118,6 +1118,27 @@
       "hero": "Scott Jahn",
       "heroColor": "b",
       "heroResult": "win",
+      "whiteAccuracy": null,
+      "blackAccuracy": null
+    },
+    "72": {
+      "id": 72,
+      "url": "duolingo:match:bot|1798854938|pm0e8r1u",
+      "event": "Duolingo Chess",
+      "white": "scottjahn",
+      "black": "Duolingo Bot",
+      "whiteElo": null,
+      "blackElo": null,
+      "result": "1/2-1/2",
+      "playedAt": "2027-01-02T01:55:38Z",
+      "timeControl": null,
+      "timeClass": "duolingo",
+      "eco": null,
+      "ecoUrl": null,
+      "termination": null,
+      "hero": "scottjahn",
+      "heroColor": "w",
+      "heroResult": "draw",
       "whiteAccuracy": null,
       "blackAccuracy": null
     }
@@ -9652,6 +9673,254 @@
       "prevSan": "Be3",
       "prevUci": "c1e3",
       "note": null
+    },
+    {
+      "id": 201,
+      "gameId": 72,
+      "ply": 12,
+      "fen": "r1bqkb1r/pppp1ppp/8/4P2n/3Q4/8/PPP2PPP/RNB1KB1R w KQkq - 1 7",
+      "sideToMove": "w",
+      "playedSan": "Bb5",
+      "playedUci": "f1b5",
+      "solutionSan": "g4",
+      "solutionUci": "g2g4",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 21.10266209735512,
+      "evalBefore": {
+        "type": "cp",
+        "value": 471
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 155
+      },
+      "fenPrev": "r1bqkb1r/pppp1ppp/5n2/4P3/3Q4/8/PPP2PPP/RNB1KB1R b KQkq - 0 6",
+      "prevSan": "Nh5",
+      "prevUci": "f6h5",
+      "note": "Trap the knight"
+    },
+    {
+      "id": 202,
+      "gameId": 72,
+      "ply": 14,
+      "fen": "r1bqkb1r/pp1p1ppp/2p5/1B2P2n/3Q4/8/PPP2PPP/RNB1K2R w KQkq - 0 8",
+      "sideToMove": "w",
+      "playedSan": "Bc4",
+      "playedUci": "b5c4",
+      "solutionSan": "Be2",
+      "solutionUci": "b5e2",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 19.71503740095705,
+      "evalBefore": {
+        "type": "cp",
+        "value": 230
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 3
+      },
+      "fenPrev": "r1bqkb1r/pppp1ppp/8/1B2P2n/3Q4/8/PPP2PPP/RNB1K2R b KQkq - 2 7",
+      "prevSan": "c6",
+      "prevUci": "c7c6",
+      "note": "Win a tempo on the knight"
+    },
+    {
+      "id": 203,
+      "gameId": 72,
+      "ply": 20,
+      "fen": "r1bqk2r/pp1p1ppp/1bp5/4P2n/2BQ4/2P5/PP3PPP/RNB2RK1 w kq - 3 11",
+      "sideToMove": "w",
+      "playedSan": "Qg4",
+      "playedUci": "d4g4",
+      "solutionSan": "Qd6",
+      "solutionUci": "d4d6",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 17.38538622216415,
+      "evalBefore": {
+        "type": "cp",
+        "value": 219
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 19
+      },
+      "fenPrev": "r1bqk2r/pp1p1ppp/2p5/b3P2n/2BQ4/2P5/PP3PPP/RNB2RK1 b kq - 2 10",
+      "prevSan": "Bb6",
+      "prevUci": "a5b6",
+      "note": "Prevent castling"
+    },
+    {
+      "id": 204,
+      "gameId": 72,
+      "ply": 22,
+      "fen": "r1bqk2r/pp1p1ppp/1bp2n2/4P3/2B3Q1/2P5/PP3PPP/RNB2RK1 w kq - 5 12",
+      "sideToMove": "w",
+      "playedSan": "Qf4",
+      "playedUci": "g4f4",
+      "solutionSan": "Qxg7",
+      "solutionUci": "g4g7",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 15.517929580191065,
+      "evalBefore": {
+        "type": "cp",
+        "value": 675
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 325
+      },
+      "fenPrev": "r1bqk2r/pp1p1ppp/1bp5/4P2n/2B3Q1/2P5/PP3PPP/RNB2RK1 b kq - 4 11",
+      "prevSan": "Nf6",
+      "prevUci": "h5f6",
+      "note": "Take hanging pawn"
+    },
+    {
+      "id": 205,
+      "gameId": 72,
+      "ply": 26,
+      "fen": "r1bqk2r/pp1p1ppp/1b6/3pP3/5Q2/2P5/PP3PPP/RNB2RK1 w kq - 0 14",
+      "sideToMove": "w",
+      "playedSan": "c4",
+      "playedUci": "c3c4",
+      "solutionSan": "Qg3",
+      "solutionUci": "f4g3",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 14.656718114416194,
+      "evalBefore": {
+        "type": "cp",
+        "value": 292
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 109
+      },
+      "fenPrev": "r1bqk2r/pp1p1ppp/1bp5/3BP3/5Q2/2P5/PP3PPP/RNB2RK1 b kq - 0 13",
+      "prevSan": "cxd5",
+      "prevUci": "c6d5",
+      "note": "Attack hanging pawn"
+    },
+    {
+      "id": 206,
+      "gameId": 72,
+      "ply": 34,
+      "fen": "r1bq1rk1/ppb2ppp/8/3pP3/2Q2B2/2N5/PP3PPP/R4RK1 w - d6 0 18",
+      "sideToMove": "w",
+      "playedSan": "Nxd5",
+      "playedUci": "c3d5",
+      "solutionSan": "exd6",
+      "solutionUci": "e5d6",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 20.041572252481345,
+      "evalBefore": {
+        "type": "cp",
+        "value": 335
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 81
+      },
+      "fenPrev": "r1bq1rk1/ppbp1ppp/8/4P3/2Q2B2/2N5/PP3PPP/R4RK1 b - - 4 17",
+      "prevSan": "d5",
+      "prevUci": "d7d5",
+      "note": "En passant capture"
+    },
+    {
+      "id": 207,
+      "gameId": 72,
+      "ply": 42,
+      "fen": "r4rk1/pp3ppp/8/bQ1RP3/5B1q/8/PP3PPP/5RK1 w - - 1 22",
+      "sideToMove": "w",
+      "playedSan": "Qa4",
+      "playedUci": "b5a4",
+      "solutionSan": "g3",
+      "solutionUci": "g2g3",
+      "altSolutions": [
+        "f4g3"
+      ],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 27.7833293906679,
+      "evalBefore": {
+        "type": "cp",
+        "value": 631
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 148
+      },
+      "fenPrev": "r2q1rk1/pp3ppp/8/bQ1RP3/5B2/8/PP3PPP/5RK1 b - - 0 21",
+      "prevSan": "Qh4",
+      "prevUci": "d8h4",
+      "note": "Attack the queen while keeping attack on the bishop, winning the bishop next move"
+    },
+    {
+      "id": 208,
+      "gameId": 72,
+      "ply": 58,
+      "fen": "3r2k1/pp4pp/1b3p2/4P3/8/7P/PP3PP1/3Q2K1 w - - 0 30",
+      "sideToMove": "w",
+      "playedSan": "Qxd8+",
+      "playedUci": "d1d8",
+      "solutionSan": "Qb3+",
+      "solutionUci": "d1b3",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "blunder",
+      "wpLoss": 74.21498255328677,
+      "evalBefore": {
+        "type": "cp",
+        "value": 529
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": -509
+      },
+      "fenPrev": "3Rr1k1/pp4pp/1b3p2/4P3/8/7P/PP3PP1/3Q2K1 b - - 1 29",
+      "prevSan": "Rxd8",
+      "prevUci": "e8d8",
+      "note": "Check without blundering the queen"
+    },
+    {
+      "id": 209,
+      "gameId": 72,
+      "ply": 112,
+      "fen": "6k1/6P1/7P/7K/8/8/8/8 w - - 1 57",
+      "sideToMove": "w",
+      "playedSan": "Kg6",
+      "playedUci": "h5g6",
+      "solutionSan": "Kg5",
+      "solutionUci": "h5g5",
+      "altSolutions": [
+        "h5g4",
+        "h5h4"
+      ],
+      "continuation": [],
+      "classification": "miss",
+      "wpLoss": 49.88509419494547,
+      "evalBefore": {
+        "type": "cp",
+        "value": 1838
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 0
+      },
+      "fenPrev": "7k/6P1/7P/7K/8/8/8/8 b - - 0 56",
+      "prevSan": "Kg8",
+      "prevUci": "h8g8",
+      "note": "Avoids stalemate"
     }
   ]
 }
