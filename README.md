@@ -55,8 +55,8 @@ them off on forks), then follow [Publishing](#publishing).
 1. **Admin → Settings**: enter your chess.com username and save. This is what
    decides which side of each game is yours, and therefore which mistakes count
    as yours.
-2. Import a game by pasting a **chess.com URL** (live, daily or analysis links
-   all work), by pasting **PGN** (one game or many), or from the **Recent
+2. Import a game by pasting a **chess.com URL** (live, daily, analysis or
+   collection links all work), by pasting **PGN** (one game or many), or from the **Recent
    chess.com games** list.
 3. Open the game and press **Analyse game**. Stockfish scores every position in
    your browser and labels each move.

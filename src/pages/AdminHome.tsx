@@ -325,7 +325,7 @@ function ImportUrlCard({ busy, onImport }: { busy: boolean; onImport: (url: stri
         </button>
       </div>
       <p className="tiny faint" style={{ marginTop: 10, marginBottom: 0 }}>
-        Live, daily and analysis links all work.
+        Live, daily, analysis and collection links all work.
       </p>
     </div>
   );

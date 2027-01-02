@@ -2,15 +2,17 @@ import { Chess } from 'chess.js';
 
 const UA = 'ChessTrainer/0.1 (personal mistake-training tool)';
 
-async function getJson(url) {
-  const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } });
+async function get(url, accept) {
+  const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: accept } });
   if (!res.ok) {
     const err = new Error(`${res.status} ${res.statusText} for ${url}`);
     err.status = res.status;
     throw err;
   }
-  return res.json();
+  return res;
 }
+
+const getJson = async (url) => (await get(url, 'application/json')).json();
 
 /** Pull the numeric id and game kind out of any chess.com game link. */
 export function parseGameUrl(input) {
@@ -23,12 +25,45 @@ export function parseGameUrl(input) {
   return { id, kind, url: `https://www.chess.com/game/${kind}/${id}` };
 }
 
+/** A game kept in a collection, as opposed to one played on the site. */
+function parseCollectionUrl(input) {
+  const m = String(input ?? '').match(/chess\.com\/(?:[a-z-]+\/)*?analysis\/collection\/([\w-]+)\/(\w+)/i);
+  // The form chess.com puts in an exported PGN's Link header, so importing the
+  // same game both ways is recognised as a duplicate.
+  return m && `https://www.chess.com/analysis/collection/${m[1]}/${m[2]}/analysis`;
+}
+
+/**
+ * Collection games are in no player's archive, and the link only carries a
+ * short id. The page it opens names the full one, which the site's own library
+ * callback turns into a PGN.
+ */
+async function fetchCollectionGame(url) {
+  try {
+    const page = await (await get(url, 'text/html')).text();
+    const id = page.match(/librarySelectedCollectionGame:\s*'([0-9a-f-]{36})'/i)?.[1];
+    if (id) {
+      const { pgn } = await getJson(`https://www.chess.com/callback/analysis/library/${id}`);
+      if (pgn) return { ...gameFromPgn(pgn), source: 'chess.com', url };
+    }
+  } catch (err) {
+    if (!err.status) throw err; // a bug or a bad PGN, not chess.com saying no
+  }
+  throw Object.assign(
+    new Error('chess.com did not return that collection game. The collection may be private, or you can paste the PGN instead.'),
+    { status: 404 }
+  );
+}
+
 /**
  * chess.com's public API is indexed by player + month, not by game id, so a bare
  * game link is resolved in two hops: the site callback yields the PGN headers
  * (players + date), then the documented archive endpoint yields the real PGN.
  */
 export async function fetchGameByUrl(input) {
+  const collectionUrl = parseCollectionUrl(input);
+  if (collectionUrl) return fetchCollectionGame(collectionUrl);
+
   const parsed = parseGameUrl(input);
   if (!parsed) throw Object.assign(new Error('Not a recognizable chess.com game URL'), { status: 400 });
 
@@ -194,7 +229,14 @@ export function parsePgn(pgn) {
   return { headers, moves, plyCount: moves.length };
 }
 
-export function gameFromPgn(pgn) {
+/**
+ * chess.com writes its "Miss" mark as a bare ☒ in collection PGNs, which is not
+ * PGN and stops the parser. Its own exports spell the same mark $9.
+ */
+const fixMissMarks = (pgn) => pgn.replace(/\{[^}]*\}|☒/g, (m) => (m === '☒' ? '$9' : m));
+
+export function gameFromPgn(rawPgn) {
+  const pgn = fixMissMarks(rawPgn);
   const { headers, plyCount } = parsePgn(pgn);
   return {
     source: 'pgn',
