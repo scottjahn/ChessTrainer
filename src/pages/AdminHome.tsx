@@ -475,13 +475,6 @@ function DuolingoGamesCard({ hasToken, onImport }: { hasToken: boolean; onImport
     window.setTimeout(() => setCopied((id) => (id === g.match_id ? null : id)), 1800);
   };
 
-  // chess.com's analysis board takes a pasted PGN, so copy first, then open it.
-  const analyse = async (g: DuolingoGame) => {
-    // Copy before opening: the clipboard refuses writes once the page loses focus.
-    await copyPgn(g);
-    window.open('https://www.chess.com/analysis', '_blank', 'noopener');
-  };
-
   const downloadAll = () => {
     const pgns = (remote ?? []).map((g) => g.pgn).filter(Boolean);
     const blob = new Blob([pgns.join('\n\n')], { type: 'application/x-chess-pgn' });
@@ -530,7 +523,7 @@ function DuolingoGamesCard({ hasToken, onImport }: { hasToken: boolean; onImport
       {!remote && !error && (
         <p className="tiny faint" style={{ margin: 0 }}>
           {hasToken
-            ? 'Pull your latest 25 Duolingo Chess matches. Import the ones worth reviewing, or copy a PGN to paste into chess.com\'s analysis board.'
+            ? 'Pull your latest 25 Duolingo Chess matches. Import the ones worth reviewing, or copy a PGN to analyse elsewhere.'
             : 'Add your Duolingo token in Settings (and save) to list your Duolingo Chess matches.'}
         </p>
       )}
@@ -560,14 +553,6 @@ function DuolingoGamesCard({ hasToken, onImport }: { hasToken: boolean; onImport
                 <td className="num" style={{ whiteSpace: 'nowrap' }}>
                   <button className="small ghost" disabled={!g.pgn} onClick={() => copyPgn(g)}>
                     {copied === g.match_id ? 'Copied' : 'Copy PGN'}
-                  </button>{' '}
-                  <button
-                    className="small"
-                    disabled={!g.pgn}
-                    title="Copies the PGN and opens chess.com's analysis board: paste it there"
-                    onClick={() => analyse(g)}
-                  >
-                    chess.com ↗
                   </button>{' '}
                   <button
                     className="small"
