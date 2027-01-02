@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-31T22:00:38.391Z",
+  "exportedAt": "2027-01-02T01:50:41.096Z",
   "counts": {
-    "puzzles": 178,
-    "games": 52,
+    "puzzles": 179,
+    "games": 53,
     "openings": 10,
     "lines": 148
   },
@@ -1099,6 +1099,27 @@
       "heroResult": "loss",
       "whiteAccuracy": 82.54,
       "blackAccuracy": 78.27
+    },
+    "71": {
+      "id": 71,
+      "url": "https://www.chess.com/analysis/collection/oliver-scott-otb-2csQHsdL2/2aFpq5uQuk/analysis",
+      "event": "?",
+      "white": "Oliver Jahn",
+      "black": "Scott Jahn",
+      "whiteElo": null,
+      "blackElo": null,
+      "result": "0-1",
+      "playedAt": "2026-12-31T00:00:00Z",
+      "timeControl": null,
+      "timeClass": null,
+      "eco": null,
+      "ecoUrl": null,
+      "termination": null,
+      "hero": "Scott Jahn",
+      "heroColor": "b",
+      "heroResult": "win",
+      "whiteAccuracy": null,
+      "blackAccuracy": null
     }
   },
   "openings": [
@@ -9604,6 +9625,33 @@
       "prevSan": "Kd4",
       "prevUci": "c3d4",
       "note": "Need to start moving the king towards the passed pawn - giving check only wins a tempo for the king in a direction it wants to go anyway"
+    },
+    {
+      "id": 200,
+      "gameId": 71,
+      "ply": 17,
+      "fen": "r1bq1rk1/ppp2ppp/2n2n2/2bp4/4P3/2PBBN2/PP3PPP/RN1Q1RK1 b - - 1 9",
+      "sideToMove": "b",
+      "playedSan": "dxe4",
+      "playedUci": "d5e4",
+      "solutionSan": "Bxe3",
+      "solutionUci": "c5e3",
+      "altSolutions": [],
+      "continuation": [],
+      "classification": "mistake",
+      "wpLoss": 18.88877819999727,
+      "evalBefore": {
+        "type": "cp",
+        "value": 236
+      },
+      "evalAfter": {
+        "type": "cp",
+        "value": 17
+      },
+      "fenPrev": "r1bq1rk1/ppp2ppp/2n2n2/2bp4/4P3/2PB1N2/PP3PPP/RNBQ1RK1 w - - 0 9",
+      "prevSan": "Be3",
+      "prevUci": "c1e3",
+      "note": null
     }
   ]
 }
